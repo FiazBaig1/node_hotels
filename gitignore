@@ -1,0 +1,5 @@
+# Ignore node_modules directry
+
+node_modules/
+
+#other enteries
