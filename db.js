@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 
 // Define the MongoDB connection URL
-const mongoURL = 'mongodb://127.0.0.1:27017/' // Replace 'mydatabase' with your
+const mongoURL = 'mongodb://127.0.0.1:27017/hotles' // Replace 'mydatabase' with your
 // Set up MongoDB connection
 mongoose.connect(mongoURL, {
     useNewUrlParser: true,
